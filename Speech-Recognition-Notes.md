@@ -12,6 +12,10 @@
 <a href=#neural-machine-translation>3. Neural Machine Translation</a><br>
 <br>
 <h2 id="language-model">Building a Language Model</h2>
+<a href="https://cmusphinx.github.io/wiki/tutoriallm/">Info from here</a><br>
+<p>The language model tells the decoder which sequences of words are possible to recognize.</p>
+<p><b>Grammars (Formal Language Theory)</b> - Rules of how valid strings are formed from a language.  No context, just form.</p>
+<p><b>JSFG</b> - Java Speech Grammar Format. A textual representation of grammars. (<a href="https://www.w3.org/TR/jsgf/">Documentation</a>)</p>
 <br>
 <h2 id="dictionary">Creating a Dictionary</h2>
 <p><b>Grapheme</b> - Smallest unit of a writing system of any given language. eg: letters, numbers, punctuation</p>
