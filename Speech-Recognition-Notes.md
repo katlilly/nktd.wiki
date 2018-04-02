@@ -1,17 +1,24 @@
-<h2>Daniel's Speech Recognition Scribblepad</h2>
-
+<h2>Basic Terms</h2>
+<p><b>Phone</b> - A context-less unit of sound.</p>
+<p><b>Senone</b> - A contextual unit of sound.</p>
+<p><b>Model</b> - Most probable feature vector. Used to optimize the comparison of a senone with every possible senone.</p>
+<p><b>Acoustic Model</b> - Contains acoustic properties for each possible senone.</p>
+<p><b>Phonetic Dictionary</b> - A mapping from words to phones.</p>
+<p><b>Language Model</b> - Defines which words could follow previously recognized words.</p>
+<br>
+<h2>Contents</h2>
 <a href=#language-model>1. Building a Language Model</a><br>
 <a href=#dictionary>2. Creating a Dictionary</a><br>
 <a href=#neural-machine-translation>3. Neural Machine Translation</a><br>
-
+<br>
 <h2 id="language-model">Building a Language Model</h2>
-
+<br>
 <h2 id="dictionary">Creating a Dictionary</h2>
 <p><b>Grapheme</b> - Smallest unit of a writing system of any given language. eg: letters, numbers, punctuation</p>
 <p><b>Phoneme</b> - A unit of sound.</p>
 <p><b>g2p-seq2seq</b> - Grapheme-to-Phoneme Sequence-to-Sequence toolkit.</p>
 <p>A phonetic dictionary provides the system with a mapping of vocabulary words to sequences of phonemes.</p>
-
+<br>
 <h2 id="neural-machine-translation">Neural Machine Translation</h2>
 <a href="https://www.tensorflow.org/tutorials/seq2seq">Info from here</a><br>
 <p><b>Tensorflow</b> - Machine learning framework developed by Google. Supports NMT (Neural Machine Translation)</p>
@@ -30,3 +37,4 @@ These vectors have no inherent meaning, it's the overall patterns of location an
 <p>The model must first look up the source and target embeddings to retrieve the corresponding word representations.</p>
 <p><b>Encoder</b> - For source language.<br>
 <b>Decoder</b> - For target language.</p>
+<br>
