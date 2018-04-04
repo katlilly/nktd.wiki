@@ -26,7 +26,7 @@
 <h2 id="neural-machine-translation">Neural Machine Translation</h2>
 <a href="https://www.tensorflow.org/tutorials/seq2seq">Info from here</a><br>
 <p><b>Tensorflow</b> - Machine learning framework developed by Google. Supports NMT (Neural Machine Translation)</p>
-<p><b>Thought Vector</b> - <a href="https://deeplearning4j.org/thoughtvectors>Typically a vector of 300-500 numbers that represent a word.</a><br>
+<p><b>Thought Vector</b> - <a href="https://deeplearning4j.org/thoughtvectors">Typically a vector of 300-500 numbers that represent a word.</a><br>
 The word is embedded in a vector space using a shallow (one hidden layer) neural network, which generates the word's context through repeated guesses.</p>
 <p>NMT first reads the source sentence with an encoder to build a thought vector, then processes the vector with a decoder to emit a translation.</p>
 <p><b>Recurrent Neural Network (RNN)</b> - <a href="http://colah.github.io/posts/2015-08-Understanding-LSTMs/">Neural networks with loops in them to allow previous information to persist.</a></p>
