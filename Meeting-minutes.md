@@ -4,7 +4,7 @@ Present: N, K, D, and T
 
 Mostly discussing what else needs to be included in report for assignment 1 (due Monday 16th). Also talked about what tasks will be assigned to which of us and what needs to be done before the alpha release deadline in May.
 
-Daniel talked about scrum framework and we agreed that this would be a good thing to follow and that one week sprints would be appropriate. He shared with us a project management template from his info sci project management paper.
+Daniel talked about scrum framework and we agreed that this would be a good thing to follow and that two week sprints with two or so 'standup meetings' each week would be appropriate. He shared with us a project management template from his info sci project management paper.
 
 Tasks over the next week: Daniel has his hands full with the voice recognition stuff. Kat will take the lead on report writing and get a complete-ish draft to others by Thursday evening. Nathan and Tobyn will think about graphics and user interfaces as well as what other games we might want to implement next.
 
