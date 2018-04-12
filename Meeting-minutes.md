@@ -1,6 +1,6 @@
 ## Wednesday 11th April 1pm
 
-Present: N, K, D, and T
+Present: N, K, T, and D
 
 Mostly discussing what else needs to be included in report for assignment 1 (due Monday 16th). Also talked about what tasks will be assigned to which of us and what needs to be done before the alpha release deadline in May.
 
