@@ -1,3 +1,10 @@
+## Friday 13th April 9am
+
+Present: N, K, and D
+
+Working on report together, and sketching a broad outline of the timeline for the whole project as well as for the next quarter of the project (up to alpha release). Also thinking about possible upcoming problems like getting in to the app without use of hands. Thought about how much slower game can be played by voice control, not just because of how fast you can say stuff relative to bashing keys, but also the time it takes for the software to interpret the voice commands.
+
+
 ## Wednesday 11th April 1pm
 
 Present: N, K, T, and D
