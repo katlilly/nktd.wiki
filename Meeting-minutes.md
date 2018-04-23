@@ -1,3 +1,18 @@
+## Monday 23rd April 1pm
+
+Present, N, K and D
+
+Assigning tasks for current sprint, ending Monday 7th May. Main tasks are getting continuous integration tool up and running, getting a version of tetris running on a phone within the app, and getting started with testing.
+
+We expect much of our effort to be spent on testing, and spent today designing unit and integration tests and assigning them
+
+Unit tests: Voice controls - Kat, Display - Daniel, Game Logic - Nathan
+Integration tests: Main menu with games - Tobyn, Tetris with voice controls - Tobyn
+
+Other tasks: Get travis CI working - Daniel, Get java gui tetris running - Kat, Put tetris in the nktd app and linked to main menu - Nathan.
+
+
+
 ## Friday 13th April 9am
 
 Present: N, K, and D
