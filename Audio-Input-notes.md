@@ -50,4 +50,10 @@ AudioFileFormat objects contain:
 <p><h3 id="mixer">Mixer</h3>
 <b>Audio Device</b> - A software interface to a physical input/output device.<br>
 In Java Sound, devices are represented by Mixer objects. These act as a kind of middleware between audio inputs and outputs.<br>
-Physical devices aren't thought of as devices, but as ports (containing each a single audio stream) into/out of a Mixer.
+Physical devices aren't thought of as devices, but as ports (containing each a single audio stream) into/out of a Mixer.</p>
+
+<p><h3 id="line">Line</h3>
+A line is an element of the path audio takes into and out of a system. Usually a path into or out of the system. Audio input and output ports are lines.<br>
+<b>Clip</b> - A kind of line into which you can load audio data prior to playback, eg. a file.<br>
+<b>DataLine</b> - A line that reads a real-time stream of audio data. Read in a buffer at a time.<br>
+</p>
