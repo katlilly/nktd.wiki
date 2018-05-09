@@ -50,10 +50,15 @@ AudioFileFormat objects contain:
 <p><h3 id="mixer">Mixer</h3>
 <b>Audio Device</b> - A software interface to a physical input/output device.<br>
 In Java Sound, devices are represented by Mixer objects. These act as a kind of middleware between audio inputs and outputs.<br>
-Physical devices aren't thought of as devices, but as ports (containing each a single audio stream) into/out of a Mixer.</p>
+Physical devices aren't thought of as devices, but as ports (containing each a single audio stream) into/out of a Mixer.<br>
+"A mixer is an audio device with one or more lines.</p>
 
 <p><h3 id="line">Line</h3>
 A line is an element of the path audio takes into and out of a system. Usually a path into or out of the system. Audio input and output ports are lines.<br>
 <b>Clip</b> - A kind of line into which you can load audio data prior to playback, eg. a file.<br>
 <b>DataLine</b> - A line that reads a real-time stream of audio data. Read in a buffer at a time.<br>
+<b>TargetDataLine</b> - A mixer's output. I expect this is what will be sending the audio into the Speech Recognizer.<br>
+<b>Events</b> A line generates 'events' when it opens or closes. Subinterfaces of Line can introduce other types of events. (Possibly of interest in telling the game to carry on after interpretation) DataLine has START and STOP events.</p>
+<p><h3 id="audio-system">Audio System</h3>
+A mixer that interfaces with the systems available 'mixers'. You can query the system to find installed audio mixers matching a specified configuration. If you like, you can skip the mixer and obtain the line directly.
 </p>
